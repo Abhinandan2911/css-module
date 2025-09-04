@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+:root {
+  --primary: #3498db;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.5;
+}
+
+header, footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+}
+
+section {
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Colors */
+.color-box {
+  width: 100px;
+  height: 100px;
+  display: inline-block;
+  margin: 10px;
+}
+.hex { background: #ff5733; }
+.rgb { background: rgb(0,128,255); }
+.hsl { background: hsl(200, 50%, 50%); }
+.gradient { background: linear-gradient(to right, red, yellow); }
+
+/* Fonts */
+.font-safe { font-family: Arial, sans-serif; }
+.font-google { font-family: 'Poppins', sans-serif; }
+
+/* Text Styling */
+.text-style {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* Backgrounds */
+.bg-color {
+  background: lightblue;
+  padding: 20px;
+}
+.bg-img {
+  background: url('https://picsum.photos/200') no-repeat center/cover;
+  height: 100px;
+  margin-top: 10px;
+}
+
+/* Box Model */
+.box-demo {
+  margin: 20px;
+  padding: 15px;
+  border: 2px solid black;
+}
+
+/* Units */
+.px { font-size: 16px; }
+.percent { width: 50%; background: lightgray; }
+.rem { font-size: 2rem; }
+
+/* Display */
+.block-demo { display: block; background: lightcoral; }
+.inline-demo { display: inline; background: lightgreen; }
+.inline-block-demo {
+  display: inline-block;
+  width: 100px;
+  height: 50px;
+  background: lightblue;
+}
+
+/* Positioning */
+.relative-box {
+  position: relative;
+  background: lightyellow;
+  padding: 30px;
+}
+.absolute-box {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: orange;
+}
+.fixed-box {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: red;
+  color: white;
+  padding: 5px;
+}
+.sticky-box {
+  position: sticky;
+  top: 0;
+  background: pink;
+  padding: 10px;
+}
+
+/* Flexbox */
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.flex-item {
+  background: lightblue;
+  padding: 20px;
+  flex: 1;
+}
+
+/* Grid */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: auto auto;
+  gap: 10px;
+}
+.grid-item {
+  background: lightgray;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body { font-size: 14px; }
+  .grid-container { grid-template-columns: 1fr; }
+}
+
+/* Transitions & Animations */
+.btn {
+  background: blue;
+  color: white;
+  padding: 10px 20px;
+  transition: background 0.3s;
+}
+.btn:hover { background: darkblue; }
+
+.fade {
+  animation: fadeIn 2s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* CSS Variables */
+.var-box {
+  background: var(--primary);
+  color: white;
+  padding: 20px;
+}
